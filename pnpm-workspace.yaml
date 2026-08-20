@@ -1,0 +1,15 @@
+# The inspected Harness rc.8 packages were released less than one day before
+# this v0.1.0 build. These exact versions are trusted exceptions for pnpm
+# installations that enforce a minimum package release age.
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-agent@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-attachment@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-brand@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-commands@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-invariants@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-llm@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-scope@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-session@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-system-prompt@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-timeout@0.1.0-rc.8'
+  - '@deepseek-ai/dsh-typert-protocol@0.1.0-rc.8'
